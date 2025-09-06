@@ -1,3 +1,52 @@
 {
-   "product" : []
+   "product" : [
+      {
+         "id" : 1,
+         "drink" : "Ice Latte",
+         "size" : ["s", "m", "l"],
+         "price" : 1.50,
+         "desc" : "Made in Cambodia",
+         "image" : "https://images.ctfassets.net/v601h1fyjgba/71VWCR6Oclk14tsdM9gTyM/6921cc6b21746f62846c99fa6a872c35/Iced_Latte.jpg"
+      },
+      {
+         "id" : 2,
+         "drink" : "Ice Mocha",
+         "size" : ["s", "m", "l"],
+         "price" : 1.80,
+         "desc" : "Made in Cambodia",
+         "image" : "https://wholefully.com/wp-content/uploads/2021/06/homemade-iced-mocha-coffee.jpg"
+      },
+      {
+         "id" : 3,
+         "drink" : "Ice Cappuccino",
+         "size" : ["s", "m", "l"],
+         "price" : 1.70,
+         "desc" : "Made in Cambodia",
+         "image" : "https://images.ctfassets.net/v601h1fyjgba/1eje3eJjFrd8FkYxT2jniv/1bd8c902f5e48d95fdd3183c9993ed04/Lite_Iced_Cappuccino_Hi__1_.jpg"
+      },
+      {
+         "id" : 4,
+         "drink" : "Ice Americano",
+         "size" : ["s", "m", "l"],
+         "price" : 1.20,
+         "desc" : "Made in Cambodia",
+         "image" : "https://images.ctfassets.net/v601h1fyjgba/1vlXSpBbgUo9yLzh71tnOT/a1afdbe54a383d064576b5e628035f04/Iced_Americano.jpg"
+      },
+      {
+         "id" : 5,
+         "drink" : "Ice Caramel Macchiato",
+         "size" : ["s", "m", "l"],
+         "price" : 2.00,
+         "desc" : "Made in Cambodia",
+         "image" : "https://www.thecookierookie.com/wp-content/uploads/2021/07/featured-iced-caramel-macchiato-recipe.jpg"
+      },
+      {
+         "id" : 6,
+         "drink" : "Machha Latte",
+         "size" : ["s", "m", "l"],
+         "price" : 2.00,
+         "desc" : "Made in Cambodia",
+         "image" : "https://preppykitchen.com/wp-content/uploads/2025/02/Iced-Matcha-Latte-Feature.jpg"
+      }
+   ]
 }
